@@ -1,0 +1,18 @@
+{
+  "name": "Ritual Zone",
+  "short_name": "Ritual Zone",
+  "description": "Zone di consegna, paga e itinerario serate per fattorini Ritual Parma",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0F1115",
+  "theme_color": "#0F1115",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
